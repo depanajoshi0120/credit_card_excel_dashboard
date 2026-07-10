@@ -6,7 +6,7 @@ expense categories, and card types (2013–2015) to identify
 customer behavior trends and high-value segments.
 
 ## Dashboard Preview
-![Dashboard](credit_card_dashboard.png)
+![Dashboard](Dashboard credit card.png)
 
 ## Tools Used
 - Microsoft Excel (Pivot Tables, Charts, Slicers, Dashboard)
